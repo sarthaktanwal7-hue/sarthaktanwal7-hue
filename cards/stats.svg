@@ -92,9 +92,9 @@
   <g opacity="0">
     <animate attributeName="opacity" from_="0" to="1" begin="0.76s" dur="0.60s" fill="freeze" />
     <animateTransform attributeName="transform" type="translate" from_="0,16" to="0,0" begin="0.76s" dur="0.60s" fill="freeze" additive="sum" />
-    <rect x="401" y="187" width="37" height="23" rx="3" fill="url(#barGrad)">
-      <animate attributeName="height" from_="0" to="23" begin="0.86s" dur="0.6s" fill="freeze" />
-      <animate attributeName="y" from_="210" to="187" begin="0.86s" dur="0.6s" fill="freeze" />
+    <rect x="401" y="203" width="37" height="7" rx="3" fill="url(#barGrad)">
+      <animate attributeName="height" from_="0" to="7" begin="0.86s" dur="0.6s" fill="freeze" />
+      <animate attributeName="y" from_="210" to="203" begin="0.86s" dur="0.6s" fill="freeze" />
     </rect>
     <text x="419" y="226" text-anchor="middle" font-family="'Space Grotesk', 'Segoe UI', system-ui, sans-serif" font-size="10" fill="#9ea8c8">Oct</text>
   </g>
@@ -118,7 +118,7 @@
     <animateTransform attributeName="transform" type="translate" from_="0,16" to="0,0" begin="0.60s" dur="0.60s" fill="freeze" additive="sum" />
     <rect x="546" y="60" width="230" height="52" rx="10" fill="rgba(139,123,255,0.08)" stroke="#2a2650" stroke-width="1" />
     <text x="560" y="80" font-family="'Space Grotesk', 'Segoe UI', system-ui, sans-serif" font-size="11" fill="#9ea8c8">🔥  Current Streak</text>
-    <text x="560" y="100" font-family="'Space Grotesk', 'Segoe UI', system-ui, sans-serif" font-size="18" font-weight="700" fill="#4fd1ff">1 days</text>
+    <text x="560" y="100" font-family="'Space Grotesk', 'Segoe UI', system-ui, sans-serif" font-size="18" font-weight="700" fill="#4fd1ff">0 days</text>
   </g>
   <g opacity="0">
     <animate attributeName="opacity" from_="0" to="1" begin="0.75s" dur="0.60s" fill="freeze" />
@@ -132,6 +132,6 @@
     <animateTransform attributeName="transform" type="translate" from_="0,16" to="0,0" begin="0.90s" dur="0.60s" fill="freeze" additive="sum" />
     <rect x="546" y="190" width="230" height="52" rx="10" fill="rgba(139,123,255,0.08)" stroke="#2a2650" stroke-width="1" />
     <text x="560" y="210" font-family="'Space Grotesk', 'Segoe UI', system-ui, sans-serif" font-size="11" fill="#9ea8c8">⚡  Busiest Day</text>
-    <text x="560" y="230" font-family="'Space Grotesk', 'Segoe UI', system-ui, sans-serif" font-size="18" font-weight="700" fill="#4fd1ff">Saturday</text>
+    <text x="560" y="230" font-family="'Space Grotesk', 'Segoe UI', system-ui, sans-serif" font-size="18" font-weight="700" fill="#4fd1ff">Monday</text>
   </g>
 </svg>

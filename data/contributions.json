@@ -1,10 +1,10 @@
 {
   "username": "sarthaktanwal7-hue",
-  "generated_at": "2026-11-30T12:59:01.903044Z",
-  "streak": 1,
+  "generated_at": "2026-12-01T20:29:42.584096Z",
+  "streak": 0,
   "active_days": 8,
-  "busiest_day": "Saturday",
-  "total_contributions": 22,
+  "busiest_day": "Monday",
+  "total_contributions": 21,
   "monthly": [
     {
       "month": "Jan",
@@ -44,11 +44,11 @@
     },
     {
       "month": "Oct",
-      "count": 3
+      "count": 1
     },
     {
       "month": "Nov",
-      "count": 19
+      "count": 20
     },
     {
       "month": "Dec",
