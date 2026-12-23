@@ -1,10 +1,10 @@
 {
   "username": "sarthaktanwal7-hue",
-  "generated_at": "2026-12-22T09:52:04.182978Z",
+  "generated_at": "2026-12-23T09:37:00.400898Z",
   "streak": 0,
-  "active_days": 3,
+  "active_days": 4,
   "busiest_day": "Monday",
-  "total_contributions": 9,
+  "total_contributions": 10,
   "monthly": [
     {
       "month": "Jan",
@@ -52,10 +52,18 @@
     },
     {
       "month": "Dec",
-      "count": 3
+      "count": 4
     }
   ],
   "repos": [
+    {
+      "name": "leetcode-solutions",
+      "description": "",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "url": "https://github.com/sarthaktanwal7-hue/leetcode-solutions"
+    },
     {
       "name": "dsa-basics-",
       "description": "",
@@ -95,14 +103,6 @@
       "stars": 0,
       "forks": 0,
       "url": "https://github.com/sarthaktanwal7-hue/sarthak_tanwal7-hue"
-    },
-    {
-      "name": "smart-services-backend",
-      "description": "",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "url": "https://github.com/sarthaktanwal7-hue/smart-services-backend"
     }
   ]
 }
