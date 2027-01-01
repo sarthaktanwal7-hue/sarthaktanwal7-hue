@@ -1,10 +1,10 @@
 {
   "username": "sarthaktanwal7-hue",
-  "generated_at": "2026-12-31T10:14:35.446857Z",
+  "generated_at": "2027-01-01T10:43:54.721208Z",
   "streak": 0,
-  "active_days": 5,
+  "active_days": 4,
   "busiest_day": "Wednesday",
-  "total_contributions": 8,
+  "total_contributions": 7,
   "monthly": [
     {
       "month": "Jan",
@@ -48,7 +48,7 @@
     },
     {
       "month": "Nov",
-      "count": 1
+      "count": 0
     },
     {
       "month": "Dec",
@@ -57,20 +57,20 @@
   ],
   "repos": [
     {
-      "name": "cypher",
-      "description": "Cypher turns public GitHub discussions into evidence-backed decision intelligence.",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "url": "https://github.com/sarthaktanwal7-hue/cypher"
-    },
-    {
       "name": "leetcode-solutions",
       "description": "",
       "language": "Python",
       "stars": 0,
       "forks": 0,
       "url": "https://github.com/sarthaktanwal7-hue/leetcode-solutions"
+    },
+    {
+      "name": "cypher",
+      "description": "Cypher turns public GitHub discussions into evidence-backed decision intelligence.",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "url": "https://github.com/sarthaktanwal7-hue/cypher"
     },
     {
       "name": "dsa-basics-",
