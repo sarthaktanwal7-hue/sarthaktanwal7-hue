@@ -489,88 +489,88 @@
   </rect>
   <rect x="682" y="126" width="11" height="11" rx="2" fill="#161b22" />
   <text x="640" y="152" font-family="'Space Grotesk', 'Segoe UI', system-ui, sans-serif" font-size="9" fill="#9ea8c8">N</text>
-  <rect x="702" y="42" width="11" height="11" rx="2" fill="#8576f4" opacity="0">
+  <rect x="702" y="42" width="11" height="11" rx="2" fill="#8b7bff" opacity="0">
     <animate attributeName="opacity" from_="0" to="1" begin="0.95s" dur="0.4s" fill="freeze" />
   </rect>
-  <rect x="702" y="56" width="11" height="11" rx="2" fill="#6d60c9" opacity="0">
+  <rect x="702" y="56" width="11" height="11" rx="2" fill="#8273ee" opacity="0">
     <animate attributeName="opacity" from_="0" to="1" begin="0.95s" dur="0.4s" fill="freeze" />
   </rect>
-  <rect x="702" y="70" width="11" height="11" rx="2" fill="#7b6de3" opacity="0">
+  <rect x="702" y="70" width="11" height="11" rx="2" fill="#8b7bff" opacity="0">
     <animate attributeName="opacity" from_="0" to="1" begin="0.95s" dur="0.4s" fill="freeze" />
   </rect>
-  <rect x="702" y="84" width="11" height="11" rx="2" fill="#6e62cc" opacity="0">
+  <rect x="702" y="84" width="11" height="11" rx="2" fill="#8374f1" opacity="0">
     <animate attributeName="opacity" from_="0" to="1" begin="0.95s" dur="0.4s" fill="freeze" />
   </rect>
-  <rect x="702" y="98" width="11" height="11" rx="2" fill="#695dc2" opacity="0">
+  <rect x="702" y="98" width="11" height="11" rx="2" fill="#7d6fe7" opacity="0">
     <animate attributeName="opacity" from_="0" to="1" begin="0.95s" dur="0.4s" fill="freeze" />
   </rect>
-  <rect x="702" y="112" width="11" height="11" rx="2" fill="#7c6ee5" opacity="0">
+  <rect x="702" y="112" width="11" height="11" rx="2" fill="#8b7bff" opacity="0">
     <animate attributeName="opacity" from_="0" to="1" begin="0.95s" dur="0.4s" fill="freeze" />
   </rect>
-  <rect x="702" y="126" width="11" height="11" rx="2" fill="#7164d0" opacity="0">
+  <rect x="702" y="126" width="11" height="11" rx="2" fill="#8576f5" opacity="0">
     <animate attributeName="opacity" from_="0" to="1" begin="0.95s" dur="0.4s" fill="freeze" />
   </rect>
-  <rect x="716" y="42" width="11" height="11" rx="2" fill="#7164d1" opacity="0">
+  <rect x="716" y="42" width="11" height="11" rx="2" fill="#8677f7" opacity="0">
     <animate attributeName="opacity" from_="0" to="1" begin="0.95s" dur="0.4s" fill="freeze" />
   </rect>
-  <rect x="716" y="56" width="11" height="11" rx="2" fill="#675cbf" opacity="0">
+  <rect x="716" y="56" width="11" height="11" rx="2" fill="#7c6ee4" opacity="0">
     <animate attributeName="opacity" from_="0" to="1" begin="0.95s" dur="0.4s" fill="freeze" />
   </rect>
-  <rect x="716" y="70" width="11" height="11" rx="2" fill="#6a5ec3" opacity="0">
+  <rect x="716" y="70" width="11" height="11" rx="2" fill="#7f70e9" opacity="0">
     <animate attributeName="opacity" from_="0" to="1" begin="0.95s" dur="0.4s" fill="freeze" />
   </rect>
-  <rect x="716" y="84" width="11" height="11" rx="2" fill="#6055b2" opacity="0">
+  <rect x="716" y="84" width="11" height="11" rx="2" fill="#7567d7" opacity="0">
     <animate attributeName="opacity" from_="0" to="1" begin="0.95s" dur="0.4s" fill="freeze" />
   </rect>
-  <rect x="716" y="98" width="11" height="11" rx="2" fill="#7366d5" opacity="0">
+  <rect x="716" y="98" width="11" height="11" rx="2" fill="#8878fa" opacity="0">
     <animate attributeName="opacity" from_="0" to="1" begin="0.95s" dur="0.4s" fill="freeze" />
   </rect>
-  <rect x="716" y="112" width="11" height="11" rx="2" fill="#695dc3" opacity="0">
+  <rect x="716" y="112" width="11" height="11" rx="2" fill="#7e70e8" opacity="0">
     <animate attributeName="opacity" from_="0" to="1" begin="0.95s" dur="0.4s" fill="freeze" />
   </rect>
-  <rect x="716" y="126" width="11" height="11" rx="2" fill="#7e70e8" opacity="0">
+  <rect x="716" y="126" width="11" height="11" rx="2" fill="#8b7bff" opacity="0">
     <animate attributeName="opacity" from_="0" to="1" begin="0.95s" dur="0.4s" fill="freeze" />
   </rect>
-  <rect x="730" y="42" width="11" height="11" rx="2" fill="#7669da" opacity="0">
+  <rect x="730" y="42" width="11" height="11" rx="2" fill="#8b7bff" opacity="0">
     <animate attributeName="opacity" from_="0" to="1" begin="0.95s" dur="0.4s" fill="freeze" />
   </rect>
-  <rect x="730" y="56" width="11" height="11" rx="2" fill="#7769db" opacity="0">
+  <rect x="730" y="56" width="11" height="11" rx="2" fill="#8b7bff" opacity="0">
     <animate attributeName="opacity" from_="0" to="1" begin="0.95s" dur="0.4s" fill="freeze" />
   </rect>
-  <rect x="730" y="70" width="11" height="11" rx="2" fill="#7164d0" opacity="0">
+  <rect x="730" y="70" width="11" height="11" rx="2" fill="#8676f6" opacity="0">
     <animate attributeName="opacity" from_="0" to="1" begin="0.95s" dur="0.4s" fill="freeze" />
   </rect>
-  <rect x="730" y="84" width="11" height="11" rx="2" fill="#6a5ec3" opacity="0">
+  <rect x="730" y="84" width="11" height="11" rx="2" fill="#7f70e9" opacity="0">
     <animate attributeName="opacity" from_="0" to="1" begin="0.95s" dur="0.4s" fill="freeze" />
   </rect>
-  <rect x="730" y="98" width="11" height="11" rx="2" fill="#8273f0" opacity="0">
+  <rect x="730" y="98" width="11" height="11" rx="2" fill="#8b7bff" opacity="0">
     <animate attributeName="opacity" from_="0" to="1" begin="0.95s" dur="0.4s" fill="freeze" />
   </rect>
-  <rect x="730" y="112" width="11" height="11" rx="2" fill="#6559ba" opacity="0">
+  <rect x="730" y="112" width="11" height="11" rx="2" fill="#7a6ce0" opacity="0">
     <animate attributeName="opacity" from_="0" to="1" begin="0.95s" dur="0.4s" fill="freeze" />
   </rect>
-  <rect x="730" y="126" width="11" height="11" rx="2" fill="#695dc2" opacity="0">
+  <rect x="730" y="126" width="11" height="11" rx="2" fill="#7e70e8" opacity="0">
     <animate attributeName="opacity" from_="0" to="1" begin="0.95s" dur="0.4s" fill="freeze" />
   </rect>
-  <rect x="744" y="42" width="11" height="11" rx="2" fill="#7467d6" opacity="0">
+  <rect x="744" y="42" width="11" height="11" rx="2" fill="#8979fb" opacity="0">
     <animate attributeName="opacity" from_="0" to="1" begin="0.95s" dur="0.4s" fill="freeze" />
   </rect>
-  <rect x="744" y="56" width="11" height="11" rx="2" fill="#8474f2" opacity="0">
+  <rect x="744" y="56" width="11" height="11" rx="2" fill="#8b7bff" opacity="0">
     <animate attributeName="opacity" from_="0" to="1" begin="0.95s" dur="0.4s" fill="freeze" />
   </rect>
-  <rect x="744" y="70" width="11" height="11" rx="2" fill="#7467d6" opacity="0">
+  <rect x="744" y="70" width="11" height="11" rx="2" fill="#8979fb" opacity="0">
     <animate attributeName="opacity" from_="0" to="1" begin="0.95s" dur="0.4s" fill="freeze" />
   </rect>
-  <rect x="744" y="84" width="11" height="11" rx="2" fill="#6f62cc" opacity="0">
+  <rect x="744" y="84" width="11" height="11" rx="2" fill="#8374f2" opacity="0">
     <animate attributeName="opacity" from_="0" to="1" begin="0.95s" dur="0.4s" fill="freeze" />
   </rect>
-  <rect x="744" y="98" width="11" height="11" rx="2" fill="#8576f5" opacity="0">
+  <rect x="744" y="98" width="11" height="11" rx="2" fill="#8b7bff" opacity="0">
     <animate attributeName="opacity" from_="0" to="1" begin="0.95s" dur="0.4s" fill="freeze" />
   </rect>
-  <rect x="744" y="112" width="11" height="11" rx="2" fill="#7467d6" opacity="0">
+  <rect x="744" y="112" width="11" height="11" rx="2" fill="#8979fb" opacity="0">
     <animate attributeName="opacity" from_="0" to="1" begin="0.95s" dur="0.4s" fill="freeze" />
   </rect>
-  <rect x="744" y="126" width="11" height="11" rx="2" fill="#6055b2" opacity="0">
+  <rect x="744" y="126" width="11" height="11" rx="2" fill="#7568d8" opacity="0">
     <animate attributeName="opacity" from_="0" to="1" begin="0.95s" dur="0.4s" fill="freeze" />
   </rect>
   <text x="702" y="152" font-family="'Space Grotesk', 'Segoe UI', system-ui, sans-serif" font-size="9" fill="#9ea8c8">D</text>
